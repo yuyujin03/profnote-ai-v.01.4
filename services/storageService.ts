@@ -1,6 +1,6 @@
 // services/storageService.ts
-import { NoteData } from '../types'; // types.ts 경로에 맞춰 수정해주세요
-window.location.hostname
+import { NoteData } from '../types';
+
 
 // 백엔드 주소 (Vite 프록시를 안 쓸 경우 직접 지정)
 const API_BASE_URL = `http://${window.location.hostname}:8080/api/recordings`;
